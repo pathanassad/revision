@@ -56,3 +56,18 @@ for i in text:
 
 print('The frequency of the character', char, 'is: ', frequency) 
 
+# write a program to remove particular character from a string 
+
+string = input('Enter a string: ') 
+
+char_to_remove = input('Enter a character to remove from the string: ') 
+
+
+for i in string:
+    if(i == char_to_remove):
+        string = string.replace(i, '') 
+
+print('the string after remove the character', char_to_remove, 'is: ', string) 
+
+
+
