@@ -217,17 +217,118 @@ print(id(L))
 print(id(backup)) 
 
 
+# list comprehension 
+
+numerics = [i for i in range(1, 11)]
+
+print(numerics) 
+
+vectors = [2, 3, 4]
+
+
+new_vectors = [i*-3 for i in vectors] 
+
+print(new_vectors) 
+
+
+maths = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] 
+
+
+squares = [i**2 for i in maths] 
+
+
+print(squares)
+
+
+divisible = [i for i in range(1, 51) if i%5 == 0]
+
+print(divisible) 
+
+
+languages = ['java', 'python', 'php', 'c', 'javascript'] 
+
+find_lang = [i for i in languages if i.startswith('p')]
+
+print(find_lang) 
+
+
+# nested if 
+
+basket = ['apple', 'guava', 'cherry', 'banana'] 
+
+my_fruits = ['apple', 'kiwi', 'grapes', 'banana']
+
+
+fruit = [fruit for fruit in my_fruits if fruit in basket if fruit.startswith('a')] 
+
+
+print(fruit) 
+
+
+# nested list 
+
+matrix  = [[i*j for i in range(1, 4)] for j in range(1, 4)] 
+
+
+print(matrix) 
+
+
+L1 = [1, 2, 3, 4]
+L2 = [5, 6, 7, 8]
+
+
+cartesian = [i*j for i in L1 for j in L2] 
+
+print(cartesian)
+
+
+# 2 ways to traverse a list 
+
+# itemwise 
+for i in my_fruits:
+    print(i) 
+
+
+# indexwise 
+
+for i in range(0, len(my_fruits)):
+    print(my_fruits[i]) 
+
+# zip 
+
+# print(list(zip(L1, L2))) 
+
+pairs = [i+j for i, j in zip(L1, L2)] 
+
+print(pairs) 
+
+
+#  everthing is object in python 
+# python list can store any kind of object
+
+
+something = [1, 2, print, type, input] 
+
+
+print(something)
+
+
+
+# create 2 lists from a given list where 
+# 1st list will contain all the odd numbers from the original list and 2nd one will contain
+# all the even numbers 
+
+
+intake = [1, 2, 3, 4, 5] 
+
+even = [number for number in intake if number%2 == 0] 
+
+odd = [number for number in intake if number%2 != 0] 
+
+
+print(even)
+print(odd) 
 
 
 
 
-
-
-
-
-
-
-
-
-
- 
