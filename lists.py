@@ -330,5 +330,9 @@ print(even)
 print(odd) 
 
 
+names = ['Asad', 'James', 'Oggy']
+ys = [i for i in names if i.startswith('A')] 
+
+print(ys) 
 
 
