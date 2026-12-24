@@ -54,6 +54,70 @@ print(nbrs1 == nbrs2)
 
 print(nbrs1 is nbrs2)
 
+# accessing 
+# you cannot do indexing and slicing it is unordered 
+names = {1, 2, 3} 
+
+# print(names[0]) 
+
+
+# Editing --> you cannot edit existing element in set 
+
+# Add 
+
+numerals = {1, 2, 3, 4} 
+
+numerals.add(5) # --> hashing controls the index position
+
+print(numerals) 
+
+
+# update --> adds multiple items at a time 
+
+numerals.update([6, 7, 8]) 
+
+print(numerals) 
+
+# Delete 
+
+# del numerals 
+
+# print(numerals) 
+
+# discard --> Does not throw an error if the item not found
+
+numerals.discard(5) 
+
+print(numerals) 
+
+# remove 
+
+numerals.remove(1) 
+
+print(numerals)
+
+# pop 
+
+numerals.pop() 
+
+print(numerals) 
+
+# clear 
+
+numerals.clear() 
+
+print(numerals) 
+
+
+
+
+
+
+
+
+
+
+
 
 
 
