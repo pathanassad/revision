@@ -150,7 +150,7 @@ print(88 in n2)
 
 print(88 not in n2) 
 
-# Itertion 
+# Iteration 
 
 for i in n1:
     print(i) 
@@ -250,6 +250,7 @@ print(fs1)
 evens = {even for even in range(1, 11) if even%2 == 0 }
 
 print(evens)
+
 
 
 
