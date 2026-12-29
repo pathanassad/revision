@@ -120,9 +120,69 @@ student['name'] = 'Asad'
 print(student) 
 
 
+# operations 
+
+# membership 
+
+print('name' in student) 
+
+# Iteration 
+
+know = {'name': 'Rumana', 'gender':'Female', 'age': 22} 
+
+
+for i in know:
+    print(i, ": ", know[i]) 
+
+
+# Functions 
+
+print(len(know)) 
+
+
+print(sorted(know)) 
+
+print(min(know)) 
+
+print(max(know)) 
+
+
+print(know.items()) 
+
+print(know.keys()) 
+
+print(know.values()) 
+
+
+n1 = {1: 2, 3: 4, 4: 5}
+
+n2 = {4: 7, 6:8} 
+
+
+n1.update(n2) 
+
+print(n1)
+
+# Comprehension 
+
+
+# { key:value for vars in iterable }
+
+squares = {i:i*i for i in range(1, 11)}
+print(squares) 
+
+distances = {'delhi':1000, 'pune':1000, 'mumbai':3000} 
+
+distance_in_miles = {i:j*0.6213 for i, j in distances.items()} 
+
+print(distance_in_miles) 
+
+days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] 
+
+temp = [30.5, 32.6, 31.8, 33.4, 29.8, 30.2, 29.9] 
 
 
 
+weather = {key:value for key, value in zip(days, temp)} 
 
-
-
+print(weather)
