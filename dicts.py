@@ -185,4 +185,18 @@ temp = [30.5, 32.6, 31.8, 33.4, 29.8, 30.2, 29.9]
 
 weather = {key:value for key, value in zip(days, temp)} 
 
-print(weather)
+print(weather) 
+
+# if condition
+
+products = {'phone':10, 'laptop':0, 'charger':32, 'tablet':0} 
+
+products_result = {key:value for key, value in products.items() if value != 0} 
+
+print(products_result) 
+
+# nested comprehension 
+
+table = {i:{j:i*j for j in range(1, 11)} for i in range(2, 5)}
+
+print(table)
